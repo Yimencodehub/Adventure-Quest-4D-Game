@@ -1,0 +1,8 @@
+{
+  "name": "Adventure Quest",
+  "description": "An interactive 2D platformer adventure game featuring multi-level progression, physics-based jumping, AI enemies, collectibles, checkpoints, health management, and synthesized sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

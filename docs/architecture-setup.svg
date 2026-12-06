@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Architecture and Local Setup">
+  <defs>
+    <style>
+      .bg { fill: #090d16; }
+      .panel { fill: #0f172a; stroke: #1e293b; stroke-width: 1.5; }
+      .sec { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.7px; }
+      .node { fill: #111827; stroke: #334155; stroke-width: 1.4; }
+      .nt { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 13px; font-weight: 700; fill: #f8fafc; }
+      .ns { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 11px; fill: #94a3b8; }
+      .cmd { font-family: 'Consolas', 'Segoe UI', monospace; font-size: 13px; fill: #34d399; }
+      .cmt { font-family: 'Consolas', 'Segoe UI', monospace; font-size: 12px; fill: #64748b; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="220" rx="18" class="bg" />
+
+  <!-- Left: System Architecture Card -->
+  <g transform="translate(18, 16)">
+    <rect width="676" height="188" rx="14" class="panel" />
+    <text x="20" y="30" class="sec" fill="#c084fc">MODULAR CLIENT ARCHITECTURE</text>
+
+    <rect x="20" y="50" width="144" height="58" rx="10" class="node" stroke="#38bdf8" />
+    <text x="92" y="75" text-anchor="middle" class="nt">React 19 UI</text>
+    <text x="92" y="94" text-anchor="middle" class="ns">HUD · Title · Modals</text>
+
+    <line x1="166" y1="79" x2="196" y2="79" stroke="#475569" stroke-width="2" />
+
+    <rect x="198" y="46" width="166" height="66" rx="10" class="node" stroke="#f59e0b" />
+    <text x="281" y="73" text-anchor="middle" class="nt">WorldEngine</text>
+    <text x="281" y="93" text-anchor="middle" class="ns">Three.js · 16 Worlds · AI</text>
+
+    <line x1="366" y1="79" x2="396" y2="79" stroke="#475569" stroke-width="2" />
+
+    <rect x="398" y="50" width="128" height="58" rx="10" class="node" stroke="#10b981" />
+    <text x="462" y="75" text-anchor="middle" class="nt">SoundEngine</text>
+    <text x="462" y="94" text-anchor="middle" class="ns">16 Songs · MP3 · Voice</text>
+
+    <rect x="540" y="50" width="118" height="58" rx="10" class="node" stroke="#f43f5e" />
+    <text x="599" y="75" text-anchor="middle" class="nt">Recorder</text>
+    <text x="599" y="94" text-anchor="middle" class="ns">.webm + Audio</text>
+
+    <!-- Bottom nodes -->
+    <rect x="20" y="124" width="312" height="46" rx="9" class="node" />
+    <text x="176" y="152" text-anchor="middle" class="ns">Procedural 3D Models · Hero Skins · GPU Textures</text>
+
+    <rect x="346" y="124" width="312" height="46" rx="9" class="node" />
+    <text x="502" y="152" text-anchor="middle" class="ns">Sanitized localStorage (Ranks · XP · Records)</text>
+  </g>
+
+  <!-- Right: Quick Terminal Card -->
+  <g transform="translate(712, 16)">
+    <rect width="470" height="188" rx="14" class="panel" />
+    <circle cx="24" cy="24" r="5.5" fill="#f43f5e" />
+    <circle cx="42" cy="24" r="5.5" fill="#fbbf24" />
+    <circle cx="60" cy="24" r="5.5" fill="#10b981" />
+    <text x="80" y="28" class="sec" fill="#94a3b8">QUICK LOCAL SETUP</text>
+
+    <text x="22" y="64" class="cmd">$ npm install</text>
+    <text x="230" y="64" class="cmt"># install dependencies</text>
+
+    <text x="22" y="94" class="cmd">$ npm run dev</text>
+    <text x="230" y="94" class="cmt"># localhost:3000</text>
+
+    <text x="22" y="124" class="cmd">$ npm run lint</text>
+    <text x="230" y="124" class="cmt"># tsc type-check</text>
+
+    <text x="22" y="154" class="cmd">$ npm run build</text>
+    <text x="230" y="154" class="cmt"># portable dist/ build</text>
+  </g>
+</svg>

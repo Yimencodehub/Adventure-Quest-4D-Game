@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 236" width="1200" height="236" role="img" aria-label="Security Performance Portability Compatibility">
+  <defs>
+    <style>
+      .box { fill: #0f172a; stroke: #1e293b; stroke-width: 1.5; }
+      .sec-title { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.8px; fill: #38bdf8; }
+      .lbl { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.6px; }
+      .ttl { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 17px; font-weight: 700; fill: #f8fafc; }
+      .txt { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 13px; fill: #94a3b8; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="236" rx="18" fill="#090d16" />
+  <text x="24" y="34" class="sec-title">ENGINEERING PILLARS · SECURITY, PERFORMANCE, PORTABILITY &amp; CROSS-PLATFORM</text>
+
+  <!-- Security -->
+  <g transform="translate(18, 52)">
+    <rect width="376" height="166" rx="14" class="box" />
+    <rect width="376" height="4" rx="2" fill="#10b981" />
+    <text x="20" y="34" class="lbl" fill="#34d399">SECURITY &amp; PRIVACY</text>
+    <text x="20" y="60" class="ttl">Hardened Client Execution</text>
+    <text x="20" y="88" class="txt">• Zero exposed API keys or tracking cookies</text>
+    <text x="20" y="110" class="txt">• Runtime storage schema sanitization</text>
+    <text x="20" y="132" class="txt">• Validated MP3 uploads &amp; URL cleanup</text>
+  </g>
+
+  <!-- Performance -->
+  <g transform="translate(412, 52)">
+    <rect width="376" height="166" rx="14" class="box" />
+    <rect width="376" height="4" rx="2" fill="#f59e0b" />
+    <text x="20" y="34" class="lbl" fill="#fbbf24">PERFORMANCE &amp; PORTABILITY</text>
+    <text x="20" y="60" class="ttl">60 FPS Zero-Leak Engine</text>
+    <text x="20" y="88" class="txt">• Full GPU geometry/material stage disposal</text>
+    <text x="20" y="110" class="txt">• Adaptive DPR, particle cap &amp; tab auto-pause</text>
+    <text x="20" y="132" class="txt">• Portable static bundle (Cloud Run / Vercel)</text>
+  </g>
+
+  <!-- Cross-Platform -->
+  <g transform="translate(806, 52)">
+    <rect width="376" height="166" rx="14" class="box" />
+    <rect width="376" height="4" rx="2" fill="#38bdf8" />
+    <text x="20" y="34" class="lbl" fill="#38bdf8">CROSS-PLATFORM</text>
+    <text x="20" y="60" class="ttl">Every Device &amp; Every OS</text>
+    <text x="20" y="88" class="txt">• Phone, Tablet, Laptop &amp; Desktop (100dvh)</text>
+    <text x="20" y="110" class="txt">• Windows, macOS, Linux, Android, iOS, ChromeOS</text>
+    <text x="20" y="132" class="txt">• Multi-touch D-Pad + WebGL context recovery</text>
+  </g>
+</svg>

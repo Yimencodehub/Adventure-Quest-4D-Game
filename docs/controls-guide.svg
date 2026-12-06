@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="Desktop and Mobile Controls">
+  <defs>
+    <style>
+      .bg { fill: #090d16; }
+      .panel { fill: #0f172a; stroke: #1e293b; stroke-width: 1.5; }
+      .sec { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.7px; }
+      .keycap { fill: #1e293b; stroke: #475569; stroke-width: 1.5; }
+      .kt { font-family: 'Consolas', 'Segoe UI', monospace; font-size: 13px; font-weight: 700; fill: #fde047; }
+      .kl { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 12.5px; fill: #cbd5e1; }
+      .btn-ring { fill: #1e293b; stroke: #e2e8f0; stroke-width: 1.8; }
+      .btn-lbl { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 11px; font-weight: 700; fill: #f8fafc; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="250" rx="18" class="bg" />
+
+  <!-- Left Panel: Keyboard & Mouse -->
+  <g transform="translate(18, 16)">
+    <rect width="676" height="218" rx="14" class="panel" />
+    <text x="20" y="30" class="sec" fill="#38bdf8">DESKTOP &amp; LAPTOP CONTROLS</text>
+
+    <!-- Row 1 -->
+    <rect x="20" y="48" width="96" height="32" rx="7" class="keycap" />
+    <text x="68" y="69" text-anchor="middle" class="kt">W A S D</text>
+    <text x="128" y="69" class="kl">3D Movement</text>
+
+    <rect x="248" y="48" width="88" height="32" rx="7" class="keycap" />
+    <text x="292" y="69" text-anchor="middle" class="kt">SPACE</text>
+    <text x="348" y="69" class="kl">Jump / x2 / Hold Glide</text>
+
+    <rect x="514" y="48" width="42" height="32" rx="7" class="keycap" />
+    <text x="535" y="69" text-anchor="middle" class="kt">J</text>
+    <text x="568" y="69" class="kl">Sword Wave</text>
+
+    <!-- Row 2 -->
+    <rect x="20" y="98" width="96" height="32" rx="7" class="keycap" />
+    <text x="68" y="119" text-anchor="middle" class="kt">SHIFT</text>
+    <text x="128" y="119" class="kl">Sky Sprint</text>
+
+    <rect x="248" y="98" width="88" height="32" rx="7" class="keycap" />
+    <text x="292" y="119" text-anchor="middle" class="kt">C / CTRL</text>
+    <text x="348" y="119" class="kl">Ground Slam</text>
+
+    <rect x="514" y="98" width="42" height="32" rx="7" class="keycap" />
+    <text x="535" y="119" text-anchor="middle" class="kt">F</text>
+    <text x="568" y="119" class="kl">4D Shift</text>
+
+    <!-- Row 3 -->
+    <rect x="20" y="148" width="96" height="32" rx="7" class="keycap" />
+    <text x="68" y="169" text-anchor="middle" class="kt">V</text>
+    <text x="128" y="169" class="kl">Chrono Slow</text>
+
+    <rect x="248" y="148" width="88" height="32" rx="7" class="keycap" />
+    <text x="292" y="169" text-anchor="middle" class="kt">Q / E</text>
+    <text x="348" y="169" class="kl">Orbit Camera (+ Drag)</text>
+
+    <rect x="514" y="148" width="42" height="32" rx="7" class="keycap" />
+    <text x="535" y="169" text-anchor="middle" class="kt">M/P</text>
+    <text x="568" y="169" class="kl">Mute / Pause</text>
+  </g>
+
+  <!-- Right Panel: Phone & Tablet Multi-Touch -->
+  <g transform="translate(712, 16)">
+    <rect width="470" height="218" rx="14" class="panel" />
+    <text x="20" y="30" class="sec" fill="#34d399">PHONE &amp; TABLET MULTI-TOUCH</text>
+
+    <!-- Virtual D-Pad diagram -->
+    <circle cx="95" cy="125" r="68" fill="#090d16" fill-opacity="0.7" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.8" />
+    <circle cx="95" cy="125" r="10" fill="#38bdf8" fill-opacity="0.85" stroke="#bae6fd" stroke-width="1.5" />
+    <rect x="77" y="66" width="36" height="36" rx="10" class="btn-ring" />
+    <text x="95" y="89" text-anchor="middle" class="btn-lbl">▲</text>
+    <rect x="34" y="107" width="36" height="36" rx="10" class="btn-ring" />
+    <text x="52" y="129" text-anchor="middle" class="btn-lbl">◀</text>
+    <rect x="120" y="107" width="36" height="36" rx="10" class="btn-ring" />
+    <text x="138" y="129" text-anchor="middle" class="btn-lbl">▶</text>
+    <rect x="77" y="148" width="36" height="36" rx="10" class="btn-ring" />
+    <text x="95" y="170" text-anchor="middle" class="btn-lbl">▼</text>
+    <text x="95" y="207" text-anchor="middle" class="kl">8-Way Left Thumb D-Pad</text>
+
+    <!-- Virtual Action Buttons diagram -->
+    <circle cx="242" cy="96" r="20" fill="#3b0764" stroke="#c084fc" stroke-width="1.8" />
+    <text x="242" y="100" text-anchor="middle" class="btn-lbl">4D</text>
+
+    <circle cx="298" cy="96" r="20" fill="#1e1b4b" stroke="#818cf8" stroke-width="1.8" />
+    <text x="298" y="100" text-anchor="middle" class="btn-lbl">⏳</text>
+
+    <circle cx="354" cy="96" r="20" class="btn-ring" />
+    <text x="354" y="100" text-anchor="middle" class="btn-lbl">⚡</text>
+
+    <circle cx="268" cy="154" r="23" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.8" />
+    <text x="268" y="158" text-anchor="middle" class="btn-lbl">⚔️</text>
+
+    <circle cx="326" cy="154" r="23" fill="#064e3b" stroke="#34d399" stroke-width="1.8" />
+    <text x="326" y="158" text-anchor="middle" class="btn-lbl">💨</text>
+
+    <circle cx="398" cy="144" r="30" fill="#78350f" stroke="#fbbf24" stroke-width="2.2" />
+    <text x="398" y="149" text-anchor="middle" class="btn-lbl">JUMP</text>
+
+    <text x="328" y="203" text-anchor="middle" class="kl">Right Actions + Screen Drag Camera</text>
+  </g>
+</svg>

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 356" width="1200" height="356" role="img" aria-label="Adventure Quest 4D Key Features">
+  <defs>
+    <style>
+      .card { fill: #0f172a; stroke: #1e293b; stroke-width: 1.5; }
+      .sec-title { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.8px; fill: #fbbf24; }
+      .h { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 18px; font-weight: 700; fill: #f8fafc; }
+      .p { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 13.5px; font-weight: 400; fill: #94a3b8; }
+      .tag { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.6px; }
+    </style>
+    <linearGradient id="frameBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="100%" stop-color="#0d1323" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="356" rx="18" fill="url(#frameBg)" />
+  <text x="24" y="34" class="sec-title">KEY GAMEPLAY FEATURES · 3D / 4D SKY-KINGDOM ACTION</text>
+
+  <!-- Card 1 -->
+  <g transform="translate(18, 52)">
+    <rect width="376" height="136" rx="14" class="card" />
+    <rect width="376" height="4" rx="2" fill="#f59e0b" />
+    <text x="20" y="34" class="tag" fill="#fbbf24">PROGRESSION</text>
+    <text x="20" y="60" class="h">16 Escalating 3D Worlds</text>
+    <text x="20" y="86" class="p">Every level changes island geometry, wind,</text>
+    <text x="20" y="106" class="p">ice traction, conveyors, pulse grids &amp; towers.</text>
+  </g>
+
+  <!-- Card 2 -->
+  <g transform="translate(412, 52)">
+    <rect width="376" height="136" rx="14" class="card" />
+    <rect width="376" height="4" rx="2" fill="#38bdf8" />
+    <text x="20" y="34" class="tag" fill="#38bdf8">4D MECHANICS</text>
+    <text x="20" y="60" class="h">Realm Shift &amp; Chrono Slow</text>
+    <text x="20" y="86" class="p">Swap Sky (A) &amp; Astral (B) platforms mid-air</text>
+    <text x="20" y="106" class="p">and slow lasers, pendulums &amp; boss orbs.</text>
+  </g>
+
+  <!-- Card 3 -->
+  <g transform="translate(806, 52)">
+    <rect width="376" height="136" rx="14" class="card" />
+    <rect width="376" height="4" rx="2" fill="#10b981" />
+    <text x="20" y="34" class="tag" fill="#34d399">ADAPTIVE AUDIO</text>
+    <text x="20" y="60" class="h">16 English Tracks + MP3</text>
+    <text x="20" y="86" class="p">Pop, EDM, Synthwave, Rock, Funk &amp; Bass,</text>
+    <text x="20" y="106" class="p">custom local MP3 support &amp; English voice.</text>
+  </g>
+
+  <!-- Card 4 -->
+  <g transform="translate(18, 204)">
+    <rect width="376" height="136" rx="14" class="card" />
+    <rect width="376" height="4" rx="2" fill="#a855f7" />
+    <text x="20" y="34" class="tag" fill="#c084fc">CUSTOMIZATION</text>
+    <text x="20" y="60" class="h">5 Hero Skins, Ranks &amp; Medals</text>
+    <text x="20" y="86" class="p">Swap 3D outfits &amp; blades, pick 1.0x–1.6x speed,</text>
+    <text x="20" y="106" class="p">earn S/A/B/C grades &amp; 6 unlockable medals.</text>
+  </g>
+
+  <!-- Card 5 -->
+  <g transform="translate(412, 204)">
+    <rect width="376" height="136" rx="14" class="card" />
+    <rect width="376" height="4" rx="2" fill="#f43f5e" />
+    <text x="20" y="34" class="tag" fill="#fb7185">BOSS ENCOUNTERS</text>
+    <text x="20" y="60" class="h">3 Multi-Phase Sky Bosses</text>
+    <text x="20" y="86" class="p">Battle Prism Warden, Citadel Warden &amp;</text>
+    <text x="20" y="106" class="p">Sky Sovereign firing dark energy spreads.</text>
+  </g>
+
+  <!-- Card 6 -->
+  <g transform="translate(806, 204)">
+    <rect width="376" height="136" rx="14" class="card" />
+    <rect width="376" height="4" rx="2" fill="#06b6d4" />
+    <text x="20" y="34" class="tag" fill="#22d3ee">CAPTURE &amp; DEMO</text>
+    <text x="20" y="60" class="h">AI Auto-Play &amp; .webm Recorder</text>
+    <text x="20" y="86" class="p">Tour all 16 stages automatically or export</text>
+    <text x="20" y="106" class="p">video + synchronized audio directly to .webm.</text>
+  </g>
+</svg>
